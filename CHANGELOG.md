@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.13.11](https://github.com/City-of-Helsinki/open-city-profile/compare/open-city-profile-v2.13.10...open-city-profile-v2.13.11) (2026-12-12)
+
+
+### Dependencies
+
+* Bump filelock from 4.2.1 to 4.3.0 ([862de1a](https://github.com/City-of-Helsinki/open-city-profile/commit/862de1a6cc1971292f7aeda0b292765331b3e739))
+
 ## [2.13.10](https://github.com/City-of-Helsinki/open-city-profile/compare/open-city-profile-v2.13.9...open-city-profile-v2.13.10) (2026-11-23)
 
 
