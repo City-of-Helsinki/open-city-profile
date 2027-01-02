@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.14.0](https://github.com/City-of-Helsinki/open-city-profile/compare/open-city-profile-v2.13.11...open-city-profile-v2.14.0) (2027-01-02)
+
+
+### Features
+
+* Add HELUSERS_PASSWORD_LOGIN_ALLOWLIST to settings ([66fcf4c](https://github.com/City-of-Helsinki/open-city-profile/commit/66fcf4ce220fdd0c17ec88f7ba80aa5e745c1b00))
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([da54576](https://github.com/City-of-Helsinki/open-city-profile/commit/da545761f792d9cd4d6499888d341d8844861644))
+
 ## [2.13.11](https://github.com/City-of-Helsinki/open-city-profile/compare/open-city-profile-v2.13.10...open-city-profile-v2.13.11) (2026-12-16)
 
 
